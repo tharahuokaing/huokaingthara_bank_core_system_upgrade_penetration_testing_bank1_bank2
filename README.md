@@ -27,7 +27,7 @@ Official bilingual maintenance announcement portal for **Huokaing Thara Bank (�
 ដើម្បីពង្រឹងគុណភាពសេវាកម្ម និងសុវត្ថិភាពប្រព័ន្ធឱ្យកាន់តែប្រសើរឡើង ធនាគារយើងខ្ញុំនឹងធ្វើការ **ធ្វើបច្ចុប្បន្នភាពប្រព័ន្ធធនាគារស្នូល (Core Banking System Upgrade)** និង **ធ្វើតេស្តសុវត្ថិភាពប្រព័ន្ធ (Penetration Testing)** សម្រាប់ **ធនាគារទី ១ (Bank 1)** និង **ធនាគារទី ២ (Bank 2)**។
 
 * **ផលប៉ះពាល់លើប្រតិបត្តិការ៖** រាល់ប្រតិបត្តិការទាំងអស់នៅក្នុង **ធនាគារទី ១ (Bank 1)** និង **ធនាគារទី ២ (Bank 2)** នឹងត្រូវផ្អាកជាបណ្តោះអាសន្ន (Pending) ⏳។
-* **ពេលវេលាដំណើរការឡើងវិញ៖** សេវាកម្ម និងប្រតិបត្តិការទាំងអស់នឹងត្រឡប់មកដំណើរការជាធម្មតាវិញនៅ **ថ្ងៃចន្ទ ទី ៣០ ខែធ្នូ ឆ្នាំ ២០២៦ វេលាម៉ោង ៨:០០ ព្រឹក** ⏰។
+* **ពេលវេលាដំណើរការឡើងវិញ៖** សេវាកម្ម និងប្រតិបត្តិការទាំងអស់នឹងត្រឡប់មកដំណើរការជាធម្មតាវិញនៅ **ថ្ងៃចន្ទ ទី ៣០ ខែវិច្ឆិកា ឆ្នាំ ២០២៦ វេលាម៉ោង ៨:០០ ព្រឹក** ⏰។
 
 យើងខ្ញុំនឹងជម្រាបជូនដំណឹងបន្ថែមភ្លាមៗ បន្ទាប់ពីការធ្វើបច្ចុប្បន្នភាពប្រព័ន្ធ និងការធ្វើតេស្តសុវត្ថិភាពទទួលបានជោគជ័យ ១០០% ✅។
 
@@ -40,7 +40,7 @@ Dear Valued Customers and Partners of **Huokaing Thara Bank**,
 To enhance our service quality and strengthen system security, we are currently conducting a **Core Banking System Upgrade** and **Penetration Testing** for **Bank 1** and **Bank 2**.
 
 * **Transaction Impact:** All transactions in **Bank 1** and **Bank 2** will remain **Pending** during this maintenance window ⏳.
-* **Service Resumption:** All services and transactions will resume normal operation on **Monday, December 30, 2026, at 8:00 AM** ⏰.
+* **Service Resumption:** All services and transactions will resume normal operation on **Monday, November 30, 2026, at 8:00 AM** ⏰.
 
 We will provide an immediate update once the core system upgrade and penetration testing are 100% successfully completed ✅.
 
