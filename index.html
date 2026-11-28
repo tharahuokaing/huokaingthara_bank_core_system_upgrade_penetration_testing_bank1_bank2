@@ -38,8 +38,29 @@
             padding: 2rem 1rem;
             min-height: 100vh;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+            max-width: 820px;
+            margin: 0 auto 1.5rem auto;
+        }
+
+        .central-logo {
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6), 0 0 20px var(--gold-glow);
         }
 
         .announcement-card {
@@ -172,14 +193,14 @@
 </head>
 <body>
 
-    <!-- Central Logo Banner -->
-    <div class="logo-container" style="display: flex; justify-content: center; align-items: center; text-align: center; width: 100%; margin: 20px 0;">
-        <img src="huokaingthara_bank_core_system_upgrade_penetration_testing_bank1_bank2.jpg" alt="Penetration Testing Announcement Logo" class="central-logo" style="display: block; margin: 0 auto;">
+    <!-- Top-Center JPG Banner -->
+    <div class="logo-container">
+        <img src="huokaingthara_bank_core_system_upgrade_penetration_testing_bank1_bank2.jpg" alt="Penetration Testing Announcement Logo" class="central-logo">
     </div>
 
     <main class="announcement-card">
         <header class="card-header">
-            <div class="bank-brand">🏦 ធនាគារ ហួរ គាំង តារា | HUOKAING THARA BANK</div>
+            <div class="bank-brand">🏦 ធនាគារ ហួកាំង ថារ៉ា | HUOKAING THARA BANK</div>
             <h1>សេចក្តីជូនដំណឹង | OFFICIAL ANNOUNCEMENT 📢</h1>
             <span class="status-badge">🛠️ Core System Upgrade &amp; Penetration Testing 🔒</span>
         </header>
@@ -189,7 +210,7 @@
             <article lang="km">
                 <div class="lang-header">🇰🇭 ភាសាខ្មែរ</div>
                 <div class="sub-title">សេចក្តីជូនដំណឹងស្តីពីការធ្វើបច្ចុប្បន្នភាពប្រព័ន្ធធនាគារស្នូល និងការធ្វើតេស្តសុវត្ថិភាពប្រព័ន្ធ 🛠️🔒</div>
-                <p>សូមគោរពជូនអតិថិជន និងដៃគូសហការទាំងអស់របស់ <span class="highlight">ធនាគារ ហួរ គាំង តារា (Huokaing Thara Bank)</span> ឱ្យបានជ្រាបថា៖</p>
+                <p>សូមគោរពជូនអតិថិជន និងដៃគូសហការទាំងអស់របស់ <span class="highlight">ធនាគារ ហួកាំង ថារ៉ា (Huokaing Thara Bank)</span> ឱ្យបានជ្រាបថា៖</p>
                 <p>ដើម្បីពង្រឹងគុណភាពសេវាកម្ម និងសុវត្ថិភាពប្រព័ន្ធឱ្យកាន់តែប្រសើរឡើង ធនាគារយើងខ្ញុំនឹងធ្វើការ <span class="highlight">ធ្វើបច្ចុប្បន្នភាពប្រព័ន្ធធនាគារស្នូល (Core Banking System Upgrade)</span> និង <span class="highlight">ធ្វើតេស្តសុវត្ថិភាពប្រព័ន្ធ (Penetration Testing)</span> សម្រាប់ <span class="highlight">ធនាគារទី ១ (Bank 1)</span> និង <span class="highlight">ធនាគារទី ២ (Bank 2)</span>។</p>
                 
                 <div class="info-box">
@@ -236,7 +257,7 @@
                 <span class="tag">#Bank1</span>
                 <span class="tag">#Bank2</span>
                 <span class="tag">#សេចក្តីជូនដំណឹង</span>
-                <span class="tag">#ធនាគារហួរគាំងតារា</span>
+                <span class="tag">#ធនាគារហួកាំងថារ៉ា</span>
             </div>
         </footer>
     </main>
