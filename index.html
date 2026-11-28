@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>សេចក្តីជូនដំណឹង | Huokaing Thara Bank Announcement</title>
+    <!-- Google Fonts: Kantumruy Pro for Khmer & Inter for English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #060913;
+            --card-bg: #0d1326;
+            --gold: #f5b942;
+            --gold-glow: rgba(245, 185, 66, 0.25);
+            --cyan: #00e5ff;
+            --cyan-glow: rgba(0, 229, 255, 0.2);
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --border-color: rgba(245, 185, 66, 0.35);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(circle at 15% 15%, var(--cyan-glow), transparent 35%),
+                radial-gradient(circle at 85% 85%, var(--gold-glow), transparent 35%);
+            color: var(--text-main);
+            font-family: 'Kantumruy Pro', 'Inter', sans-serif;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .announcement-card {
+            max-width: 820px;
+            width: 100%;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7), 0 0 25px var(--gold-glow);
+            overflow: hidden;
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, #111a33 0%, #090e1c 100%);
+            border-bottom: 2px solid var(--gold);
+            padding: 2rem 1.5rem;
+            text-align: center;
+        }
+
+        .bank-brand {
+            color: var(--gold);
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background: rgba(0, 229, 255, 0.12);
+            color: var(--cyan);
+            border: 1px solid var(--cyan);
+            padding: 0.35rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        .content-section {
+            padding: 2rem;
+        }
+
+        .lang-header {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            color: var(--gold);
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .sub-title {
+            color: var(--cyan);
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-main);
+        }
+
+        .info-box {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 4px solid var(--cyan);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.25rem;
+            margin: 1.25rem 0;
+        }
+
+        .info-box ul {
+            list-style: none;
+        }
+
+        .info-box li {
+            margin-bottom: 0.6rem;
+        }
+
+        .info-box li:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+            margin: 2rem 0;
+        }
+
+        .card-footer {
+            background: #080c18;
+            padding: 1.5rem 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            text-align: center;
+        }
+
+        .hashtags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .tag {
+            background: rgba(245, 185, 66, 0.1);
+            color: var(--gold);
+            padding: 0.25rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 600px) {
+            .content-section {
+                padding: 1.5rem 1.25rem;
+            }
+            .bank-brand {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Central Logo Banner -->
+    <div class="logo-container" style="display: flex; justify-content: center; align-items: center; text-align: center; width: 100%; margin: 20px 0;">
+        <img src="huokaingthara_bank_core_system_upgrade_penetration_testing_bank1_bank2.jpg" alt="Penetration Testing Announcement Logo" class="central-logo" style="display: block; margin: 0 auto;">
+    </div>
+
+    <main class="announcement-card">
+        <header class="card-header">
+            <div class="bank-brand">🏦 ធនាគារ ហួរ គាំង តារា | HUOKAING THARA BANK</div>
+            <h1>សេចក្តីជូនដំណឹង | OFFICIAL ANNOUNCEMENT 📢</h1>
+            <span class="status-badge">🛠️ Core System Upgrade &amp; Penetration Testing 🔒</span>
+        </header>
+
+        <section class="content-section">
+            <!-- Khmer Section -->
+            <article lang="km">
+                <div class="lang-header">🇰🇭 ភាសាខ្មែរ</div>
+                <div class="sub-title">សេចក្តីជូនដំណឹងស្តីពីការធ្វើបច្ចុប្បន្នភាពប្រព័ន្ធធនាគារស្នូល និងការធ្វើតេស្តសុវត្ថិភាពប្រព័ន្ធ 🛠️🔒</div>
+                <p>សូមគោរពជូនអតិថិជន និងដៃគូសហការទាំងអស់របស់ <span class="highlight">ធនាគារ ហួរ គាំង តារា (Huokaing Thara Bank)</span> ឱ្យបានជ្រាបថា៖</p>
+                <p>ដើម្បីពង្រឹងគុណភាពសេវាកម្ម និងសុវត្ថិភាពប្រព័ន្ធឱ្យកាន់តែប្រសើរឡើង ធនាគារយើងខ្ញុំនឹងធ្វើការ <span class="highlight">ធ្វើបច្ចុប្បន្នភាពប្រព័ន្ធធនាគារស្នូល (Core Banking System Upgrade)</span> និង <span class="highlight">ធ្វើតេស្តសុវត្ថិភាពប្រព័ន្ធ (Penetration Testing)</span> សម្រាប់ <span class="highlight">ធនាគារទី ១ (Bank 1)</span> និង <span class="highlight">ធនាគារទី ២ (Bank 2)</span>។</p>
+                
+                <div class="info-box">
+                    <ul>
+                        <li>⏳ <strong>ផលប៉ះពាល់លើប្រតិបត្តិការ៖</strong> រាល់ប្រតិបត្តិការទាំងអស់នៅក្នុង <span class="highlight">ធនាគារទី ១ (Bank 1)</span> និង <span class="highlight">ធនាគារទី ២ (Bank 2)</span> នឹងត្រូវផ្អាកជាបណ្តោះអាសន្ន (Pending)។</li>
+                        <li>⏰ <strong>ពេលវេលាដំណើរការឡើងវិញ៖</strong> សេវាកម្ម និងប្រតិបត្តិការទាំងអស់នឹងត្រឡប់មកដំណើរការជាធម្មតាវិញនៅ <span class="highlight">ថ្ងៃចន្ទ ទី ៣០ ខែធ្នូ ឆ្នាំ ២០២៦ វេលាម៉ោង ៨:០០ ព្រឹក</span>។</li>
+                    </ul>
+                </div>
+
+                <p>យើងខ្ញុំនឹងជម្រាបជូនដំណឹងបន្ថែមភ្លាមៗ បន្ទាប់ពីការធ្វើបច្ចុប្បន្នភាពប្រព័ន្ធ និងការធ្វើតេស្តសុវត្ថិភាពទទួលបានជោគជ័យ ១០០% ✅។</p>
+                <p>សូមអភ័យទោសចំពោះភាពរអាក់រអួលដែលអាចកើតមានឡើង និងសូមអរគុណសម្រាប់ការយោគយល់ និងការគាំទ្ររបស់លោកអ្នក! 🙏💙</p>
+            </article>
+
+            <div class="divider"></div>
+
+            <!-- English Section -->
+            <article lang="en">
+                <div class="lang-header">🇬🇧 English</div>
+                <div class="sub-title">Notice of Core Banking System Upgrade &amp; Security Penetration Testing 🛠️🔒</div>
+                <p>Dear Valued Customers and Partners of <span class="highlight">Huokaing Thara Bank</span>,</p>
+                <p>To enhance our service quality and strengthen system security, we are currently conducting a <span class="highlight">Core Banking System Upgrade</span> and <span class="highlight">Penetration Testing</span> for <span class="highlight">Bank 1</span> and <span class="highlight">Bank 2</span>.</p>
+                
+                <div class="info-box">
+                    <ul>
+                        <li>⏳ <strong>Transaction Impact:</strong> All transactions in <span class="highlight">Bank 1</span> and <span class="highlight">Bank 2</span> will remain <span class="highlight">Pending</span> during this maintenance window.</li>
+                        <li>⏰ <strong>Service Resumption:</strong> All services and transactions will resume normal operation on <span class="highlight">Monday, December 30, 2026, at 8:00 AM</span>.</li>
+                    </ul>
+                </div>
+
+                <p>We will provide an immediate update once the core system upgrade and penetration testing are 100% successfully completed ✅.</p>
+                <p>We sincerely apologize for any inconvenience caused and thank you for your patience and continued support! 🙏💙</p>
+            </article>
+        </section>
+
+        <footer class="card-footer">
+            <div class="hashtags">
+                <span class="tag">#HuokaingTharaBank</span>
+                <span class="tag">#SystemUpgrade</span>
+                <span class="tag">#CoreBankingUpgrade</span>
+                <span class="tag">#PenetrationTesting</span>
+                <span class="tag">#CyberSecurity</span>
+                <span class="tag">#BankMaintenance</span>
+                <span class="tag">#ServiceAnnouncement</span>
+                <span class="tag">#Bank1</span>
+                <span class="tag">#Bank2</span>
+                <span class="tag">#សេចក្តីជូនដំណឹង</span>
+                <span class="tag">#ធនាគារហួរគាំងតារា</span>
+            </div>
+        </footer>
+    </main>
+
+</body>
+</html>
